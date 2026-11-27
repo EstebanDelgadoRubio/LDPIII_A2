@@ -1,0 +1,14 @@
+C:\Users\esteb\source\repos\Act2\Act2\obj\Debug\Act2.csproj.AssemblyReference.cache
+C:\Users\esteb\source\repos\Act2\Act2\obj\Debug\Act2.MenuForm.resources
+C:\Users\esteb\source\repos\Act2\Act2\obj\Debug\Act2.SaludoForm.resources
+C:\Users\esteb\source\repos\Act2\Act2\obj\Debug\Act2.InfoPersonalForm.resources
+C:\Users\esteb\source\repos\Act2\Act2\obj\Debug\Act2.OperacionesForm.resources
+C:\Users\esteb\source\repos\Act2\Act2\obj\Debug\Act2.LoginForm.resources
+C:\Users\esteb\source\repos\Act2\Act2\obj\Debug\Act2.Properties.Resources.resources
+C:\Users\esteb\source\repos\Act2\Act2\obj\Debug\Act2.csproj.GenerateResource.cache
+C:\Users\esteb\source\repos\Act2\Act2\obj\Debug\Act2.csproj.CoreCompileInputs.cache
+C:\Users\esteb\source\repos\Act2\Act2\bin\Debug\Act2.exe.config
+C:\Users\esteb\source\repos\Act2\Act2\bin\Debug\Act2.exe
+C:\Users\esteb\source\repos\Act2\Act2\bin\Debug\Act2.pdb
+C:\Users\esteb\source\repos\Act2\Act2\obj\Debug\Act2.exe
+C:\Users\esteb\source\repos\Act2\Act2\obj\Debug\Act2.pdb
